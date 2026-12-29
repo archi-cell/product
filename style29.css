@@ -1,0 +1,43 @@
+.card{
+    background-color: white;
+    margin:15px auto;
+    height:600px;
+    width:600px;
+    padding:100px
+}
+.profile{
+    background-color:yellow;
+    padding:100px;
+    text-align:right
+}
+h2{
+    color:black;
+    text-align:left 
+}
+p{
+    background-color: white;
+    text-align:left;
+}
+h3{
+    color:black;
+    text-align: left
+}
+.view{
+    background-color: blue;
+    color:white;
+    text-align: center;
+    padding:10px;
+    display:block;
+    width:600px
+}
+.option{
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 10px;
+    width: 600px
+
+}
+body{
+    background-color: white;
+}
